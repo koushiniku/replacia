@@ -8,14 +8,14 @@ This solution replaces all that on a single board with a FTDI FT245R chip and so
 
 Pin | Name | Type | Description
 --- | ---- | ---- | -----------
-1 | &phiv;2 | Input | PHI2: The system clock.
-2 | CS# | Input | Chip Select from the address decode logic.
-3 | R/W# | Input | RWB signal from the CPU.
-4 | GND | Power Input | Ground.
-5 | V<sub>CC</sub> | Power Input | +5V DC. (+3.3V is unsupported without adding a 12 MHz crystal or upgrading to FT245RN.)
-6 | A0 | Input | Address bit 0 from the CPU.
-7 | IRQ# | Open Drain Output | Interrupt to the CPU indicating received data is ready to be read. (If you prefer a push-pull interrupt output, replace the 74LVC1G38 with a 74LVC1G00.)
-8 | RES# | Input | RESB reset signal from the CPU. This clears the interrupt enable register.
+1 | RES# | Input | RESB reset signal from the CPU. This clears the interrupt enable register.
+2 | IRQ# | Open Drain Output | Interrupt to the CPU indicating received data is ready to be read. (If you prefer a push-pull interrupt output, replace the 74LVC1G38 with a 74LVC1G00.)
+3 | A0 | Input | Address bit 0 from the CPU.
+4 | V<sub>CC</sub> | Power Input | +5V DC. (+3.3V is unsupported without adding a 12 MHz crystal or upgrading to FT245RN.)
+5 | GND | Power Input | Ground.
+6 | R/W# | Input | RWB signal from the CPU.
+7 | CS# | Input | Chip Select from the address decode logic.
+8 | &phiv;2 | Input | PHI2: The system clock.
 9&ndash;16 | D0&ndash;D7 | Input/Output | The CPU data bus.
 
 ## Register 0 &mdash; CSR
